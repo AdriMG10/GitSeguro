@@ -1,0 +1,9 @@
+# Archivos de log
+*.log
+
+# Directorio del entorno virtual
+venv/
+.venv/
+env/
+.env_dir/
+
